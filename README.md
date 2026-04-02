@@ -1,0 +1,1 @@
+# SYNOPSES-advanced-Supply.Chain.Security.Analyzer
